@@ -1,15 +1,18 @@
 package br.edu.ifpb.ads.padroes.atv1.rpg;
 
-public class CriadorPersonagem {
+import br.edu.ifpb.ads.padroes.atv1.rpg.equipamentos.arma.Arma;
+import br.edu.ifpb.ads.padroes.atv1.rpg.equipamentos.armadura.Armadura;
 
+public class CriadorPersonagemAntigo {
+/*
     public static Personagem criarPersonagem(String nome, String raca, String classe) {
 
-        int forca = 0, inteligencia = 0, agilidade = 0, vida = 0, mana = 0;
+        //int forca = 0, inteligencia = 0, agilidade = 0, vida = 0, mana = 0;
         Arma arma = null;
         Armadura armadura = null;
         String[] habilidades = null;
 
-        if (raca.equals("Humano")) {
+        /*if (raca.equals("Humano")) {
             if (classe.equals("Guerreiro")) {
                 forca = 15;
                 inteligencia = 8;
@@ -131,6 +134,6 @@ public class CriadorPersonagem {
         }
 
         return base;
-    }
+    }*/
 
 }
